@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#03152f">
+  <meta name="description" content="Aqualife Água Purificada — conheça as opções de 500 ml, 1,5 L, 10 L e 25 L e solicite um orçamento para casa, empresa, evento ou revenda.">
+  <title>Aqualife | Água pura para todos os momentos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+
+  <header class="site-header" id="topo">
+    <a class="brand brand-lockup" href="#inicio" aria-label="Aqualife — voltar ao início">
+      <span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="brand-copy"><strong>Aqualife</strong><small>Água Purificada</small></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-menu" id="main-menu" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#solucoes">Soluções</a>
+      <a href="#qualidade">Qualidade</a>
+      <a href="#contacto">Contacto</a>
+      <a class="nav-cta" href="#orcamento">Solicitar orçamento</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <video class="hero-video" id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/aqualife-poster-hero.jfif" aria-hidden="true">
+        <source media="(max-width: 720px)" src="assets/aqualife-mobile.webm" type="video/webm">
+        <source media="(max-width: 720px)" src="assets/aqualife-mobile.mp4" type="video/mp4">
+        <source src="assets/aqualife-desktop.webm" type="video/webm">
+        <source src="assets/aqualife-desktop.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <canvas class="particle-canvas" id="particle-canvas" aria-hidden="true"></canvas>
+      <div class="light-beam beam-one" aria-hidden="true"></div>
+      <div class="light-beam beam-two" aria-hidden="true"></div>
+      <div class="hero-mist" aria-hidden="true"></div>
+      <div class="hero-wave wave-back" aria-hidden="true"></div>
+      <div class="hero-wave wave-front" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Aqualife Água Purificada</p>
+          <h1 id="hero-title">Água pura para <em>todos os momentos.</em></h1>
+          <p class="hero-lead">Quatro opções para acompanhar a sua rotina, a sua família e o seu negócio — com uma apresentação premium, simples e pronta para gerar pedidos.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#produtos">Conheça nossas opções</a>
+            <a class="button button-glass" href="#orcamento">Solicitar orçamento</a>
+          </div>
+          <div class="hero-points" aria-label="Destaques">
+            <span><i></i> Água purificada</span>
+            <span><i></i> Quatro tamanhos</span>
+            <span><i></i> Pedidos rápidos</span>
+          </div>
+        </div>
+
+        <div class="cinematic-stage" id="cinematic-stage" aria-label="Apresentação animada das quatro garrafas Aqualife">
+          <div class="stage-orbit orbit-one" aria-hidden="true"></div>
+          <div class="stage-orbit orbit-two" aria-hidden="true"></div>
+          <div class="stage-glow" aria-hidden="true"></div>
+          <div class="stage-reflection" aria-hidden="true"></div>
+          <div class="water-ring ring-one" aria-hidden="true"></div>
+          <div class="water-ring ring-two" aria-hidden="true"></div>
+
+          <figure class="hero-product hero-product-25" data-product="25 L">
+            <img src="assets/product-25l-cutout.png" alt="Garrafa Aqualife de 25 litros">
+            <figcaption>25 L</figcaption>
+          </figure>
+          <figure class="hero-product hero-product-15" data-product="1,5 L">
+            <img src="assets/product-1_5l-cutout.png" alt="Garrafa Aqualife de 1,5 litros">
+            <figcaption>1,5 L</figcaption>
+          </figure>
+          <figure class="hero-product hero-product-10" data-product="10 L">
+            <img src="assets/product-10l-cutout.png" alt="Garrafa Aqualife de 10 litros">
+            <figcaption>10 L</figcaption>
+          </figure>
+          <figure class="hero-product hero-product-500" data-product="500 ml">
+            <img src="assets/product-500ml-cutout.png" alt="Garrafa Aqualife de 500 mililitros">
+            <figcaption>500 ml</figcaption>
+          </figure>
+
+          <div class="splash-cluster splash-a" aria-hidden="true"></div>
+          <div class="splash-cluster splash-b" aria-hidden="true"></div>
+          <div class="stage-caption" aria-hidden="true">
+            <span>Experiência líquida</span>
+            <b id="stage-product-name">Aqualife 500 ml</b>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-controls" aria-label="Controles da animação">
+        <button type="button" id="hero-toggle" aria-label="Pausar animação"><span class="pause-icon">Ⅱ</span></button>
+        <button type="button" id="hero-restart" aria-label="Reiniciar animação">↻</button>
+        <div class="timeline"><span></span></div>
+        <small>Loop cinematográfico</small>
+      </div>
+
+      <a class="scroll-cue" href="#produtos" aria-label="Descer para os produtos"><span></span>Descobrir</a>
+    </section>
+
+    <section class="section trust-strip" aria-label="Diferenciais Aqualife">
+      <article class="reveal"><strong>01</strong><div><b>Pureza visual</b><span>Identidade fresca e reconhecível</span></div></article>
+      <article class="reveal"><strong>02</strong><div><b>Opções para cada necessidade</b><span>Do consumo individual ao familiar</span></div></article>
+      <article class="reveal"><strong>03</strong><div><b>Orçamento automático</b><span>Pedido organizado em poucos passos</span></div></article>
+      <article class="reveal"><strong>04</strong><div><b>Contacto direto</b><span>Mensagem pronta para atendimento</span></div></article>
+    </section>
+
+    <section class="section products-section" id="produtos">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow dark"><span></span>Nossos produtos</p>
+          <h2>Escolha a Aqualife ideal para o seu momento.</h2>
+        </div>
+        <p>As imagens abaixo preservam os formatos, tampas, rótulos, cores e proporções dos quatro produtos enviados.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card reveal" data-product-id="500ml" data-name="Aqualife 500 ml" data-size="500 ml">
+          <div class="product-light" aria-hidden="true"></div>
+          <span class="product-tag">Individual</span>
+          <div class="product-image"><img src="assets/product-500ml-cutout.png" alt="Aqualife 500 ml"></div>
+          <div class="product-content">
+            <p class="product-kicker">Prática e leve</p>
+            <h3>Aqualife 500 ml</h3>
+            <p>Para trabalho, escola, desporto, viagens e consumo em movimento.</p>
+            <div class="product-actions">
+              <div class="qty-control" aria-label="Quantidade de Aqualife 500 ml">
+                <button type="button" data-action="minus" aria-label="Diminuir quantidade">−</button>
+                <output>1</output>
+                <button type="button" data-action="plus" aria-label="Aumentar quantidade">+</button>
+              </div>
+              <button class="add-product" type="button">Adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal featured" data-product-id="1500ml" data-name="Aqualife 1,5 litros" data-size="1,5 L">
+          <div class="product-light" aria-hidden="true"></div>
+          <span class="product-tag">Dia a dia</span>
+          <div class="product-image"><img src="assets/product-1_5l-cutout.png" alt="Aqualife 1,5 litros"></div>
+          <div class="product-content">
+            <p class="product-kicker">Mais hidratação</p>
+            <h3>Aqualife 1,5 L</h3>
+            <p>Uma opção versátil para refeições, família, viagens e rotina prolongada.</p>
+            <div class="product-actions">
+              <div class="qty-control" aria-label="Quantidade de Aqualife 1,5 litros">
+                <button type="button" data-action="minus" aria-label="Diminuir quantidade">−</button>
+                <output>1</output>
+                <button type="button" data-action="plus" aria-label="Aumentar quantidade">+</button>
+              </div>
+              <button class="add-product" type="button">Adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-product-id="10l" data-name="Aqualife 10 litros" data-size="10 L">
+          <div class="product-light" aria-hidden="true"></div>
+          <span class="product-tag">Casa e negócio</span>
+          <div class="product-image"><img src="assets/product-10l-cutout.png" alt="Aqualife 10 litros"></div>
+          <div class="product-content">
+            <p class="product-kicker">Mais autonomia</p>
+            <h3>Aqualife 10 L</h3>
+            <p>Para casas, pequenos escritórios, lojas e pontos de consumo diário.</p>
+            <div class="product-actions">
+              <div class="qty-control" aria-label="Quantidade de Aqualife 10 litros">
+                <button type="button" data-action="minus" aria-label="Diminuir quantidade">−</button>
+                <output>1</output>
+                <button type="button" data-action="plus" aria-label="Aumentar quantidade">+</button>
+              </div>
+              <button class="add-product" type="button">Adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-product-id="25l" data-name="Aqualife 25 litros" data-size="25 L">
+          <div class="product-light" aria-hidden="true"></div>
+          <span class="product-tag">Grande consumo</span>
+          <div class="product-image"><img src="assets/product-25l-cutout.png" alt="Aqualife 25 litros"></div>
+          <div class="product-content">
+            <p class="product-kicker">Formato económico</p>
+            <h3>Aqualife 25 L</h3>
+            <p>Para famílias, empresas, eventos, revendedores e pontos comerciais.</p>
+            <div class="product-actions">
+              <div class="qty-control" aria-label="Quantidade de Aqualife 25 litros">
+                <button type="button" data-action="minus" aria-label="Diminuir quantidade">−</button>
+                <output>1</output>
+                <button type="button" data-action="plus" aria-label="Aumentar quantidade">+</button>
+              </div>
+              <button class="add-product" type="button">Adicionar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="section origin-section" id="origem">
+      <div class="origin-card reveal">
+        <p class="eyebrow dark"><span></span>Origem e pureza</p>
+        <h2>Pureza que nasce da natureza</h2>
+        <p class="origin-intro">A Aqualife é uma água purificada desenvolvida para oferecer frescor, leveza e confiança em cada gole. Seu processo de tratamento busca preservar a qualidade, garantindo uma água limpa, agradável e ideal para o consumo diário.</p>
+        <div class="water-data-list">
+          <span>Fonte: <b>Água da rede</b></span>
+          <span>Processo de purificação: <b>Osmose reversa</b></span>
+          <span>pH: <b>6.5 - 7.0</b></span>
+          <span>Nitratos: <b>&lt; 0,50 mg/L</b></span>
+          <span>Nitritos: <b>&lt; 0,03 mg/L</b></span>
+          <span>Cloretos: <b>24,82 mg/L</b></span>
+          <span>Amoníaco: <b>&lt; 0,04 mg/L</b></span>
+          <span>Conservação: <b>local fresco e seco, fora do alcance de raios solares</b></span>
+        </div>
+        <p class="data-source-note">Dados técnicos baseados nas informações visíveis no rótulo enviado da Aqualife.</p>
+      </div>
+
+      <div class="origin-visual reveal" aria-label="Referência visual da Aqualife">
+        <div class="origin-glow" aria-hidden="true"></div>
+        <img src="assets/aqualife-poster-hero.jfif" alt="Poster promocional Aqualife com garrafas e água em movimento">
+        <span class="origin-leaf leaf-one" aria-hidden="true"></span>
+        <span class="origin-leaf leaf-two" aria-hidden="true"></span>
+        <div class="origin-badge"><b>Água purificada</b><small>Pureza, cuidado e frescor</small></div>
+      </div>
+    </section>
+
+    <section class="section minerals-section" id="minerais">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow dark"><span></span>Composição</p>
+          <h2>Minerais e qualidade</h2>
+        </div>
+        <p>Informações organizadas com base nos dados impressos no rótulo da Aqualife.</p>
+      </div>
+
+      <div class="mineral-grid">
+        <article class="mineral-card reveal"><strong>pH</strong><h3>pH</h3><p>Faixa indicada no rótulo: 6.5 - 7.0.</p></article>
+        <article class="mineral-card reveal"><strong>NO₃</strong><h3>Nitratos</h3><p>Menor que 0,50 mg/L.</p></article>
+        <article class="mineral-card reveal"><strong>NO₂</strong><h3>Nitritos</h3><p>Menor que 0,03 mg/L.</p></article>
+        <article class="mineral-card reveal"><strong>Cl</strong><h3>Cloretos</h3><p>24,82 mg/L.</p></article>
+        <article class="mineral-card reveal"><strong>NH₃</strong><h3>Amoníaco</h3><p>Menor que 0,04 mg/L.</p></article>
+        <article class="mineral-card reveal"><strong>H₂O</strong><h3>Fonte</h3><p>Água da rede, purificada por osmose reversa.</p></article>
+        <article class="mineral-card reveal"><strong>◎</strong><h3>Purificação</h3><p>Purificada usando o método de osmose reversa.</p></article>
+        <article class="mineral-card reveal"><strong>☼</strong><h3>Conservação</h3><p>Guardar em local fresco e seco, fora do alcance de raios solares.</p></article>
+      </div>
+      <p class="mineral-disclaimer reveal">Dados técnicos baseados nas informações visíveis no rótulo enviado da garrafa Aqualife.</p>
+    </section>
+
+    <section class="section benefits-section" id="beneficios">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow dark"><span></span>Benefícios</p>
+          <h2>Hidratação essencial para todos os momentos</h2>
+        </div>
+        <p>Da rotina individual ao consumo familiar e empresarial, existe uma opção Aqualife para acompanhar cada necessidade.</p>
+      </div>
+
+      <div class="benefit-marquee" aria-hidden="true">
+        <div class="benefit-marquee-track">
+          <span>Com você em cada ritmo do dia.</span>
+          <span>O melhor da natureza em cada gole.</span>
+          <span>Brindamos à pureza e ao frescor.</span>
+          <span>Não é só água, é vida.</span>
+          <span>Com você em cada ritmo do dia.</span>
+          <span>O melhor da natureza em cada gole.</span>
+          <span>Brindamos à pureza e ao frescor.</span>
+          <span>Não é só água, é vida.</span>
+        </div>
+      </div>
+
+      <div class="benefit-grid">
+        <article class="benefit-card reveal"><i>❄</i><h3>Refrescante</h3><p>Sensação leve e fresca para o consumo diário.</p></article>
+        <article class="benefit-card reveal"><i>☀</i><h3>Ideal para o dia a dia</h3><p>Prática para trabalho, escola, casa e deslocamentos.</p></article>
+        <article class="benefit-card reveal"><i>✦</i><h3>Perfeita para eventos</h3><p>Opções de tamanhos para diferentes ocasiões.</p></article>
+        <article class="benefit-card reveal"><i>◌</i><h3>Embalagem prática</h3><p>Garrafas com visual moderno, azul e tampa verde.</p></article>
+        <article class="benefit-card reveal"><i>✓</i><h3>Qualidade controlada</h3><p>Comunicação clara sobre processo, composição e conservação.</p></article>
+        <article class="benefit-card reveal"><i>≈</i><h3>Água purificada</h3><p>Uma experiência focada em pureza, confiança e frescor.</p></article>
+      </div>
+    </section>
+
+    <section class="section campaign-section" id="campanha">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow dark"><span></span>Campanha visual</p>
+          <h2>Visual publicitário preparado para apresentação</h2>
+        </div>
+        <p>Imagens já presentes no projeto, organizadas em uma galeria premium alinhada à identidade da Aqualife.</p>
+      </div>
+
+      <div class="campaign-grid reveal">
+        <figure class="campaign-feature"><img src="assets/aqualife-poster-hero.jfif" alt="Campanha Aqualife com garrafas sobre fundo azul"><figcaption>Pureza em destaque</figcaption></figure>
+        <figure><img src="assets/images__7_.jfif" alt="Campanha Aqualife com duas garrafas"><figcaption>Opções para cada momento</figcaption></figure>
+        <figure><img src="assets/images__6_.jfif" alt="Campanha Aqualife na praia"><figcaption>Frescor e movimento</figcaption></figure>
+        <figure><img src="assets/images__4_.jfif" alt="Campanha Aqualife na natureza"><figcaption>O melhor da natureza</figcaption></figure>
+        <figure><img src="assets/campaign-galao-5l.jpg" alt="Campanha Aqualife com garrafão em destaque"><figcaption>Formatos para partilhar</figcaption></figure>
+        <figure><img src="assets/campaign-500ml-hand.jpg" alt="Campanha Aqualife com garrafa de 500 ml na mão"><figcaption>Praticidade diária</figcaption></figure>
+        <figure><img src="assets/campaign-athlete.jpg" alt="Campanha Aqualife com atleta bebendo água"><figcaption>Hidratação em cada ritmo</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section solutions-section" id="solucoes">
+      <div class="solutions-visual reveal">
+        <div class="visual-card visual-main">
+          <img src="assets/images__4_.jfif" alt="Campanha Aqualife em ambiente natural">
+        </div>
+        <div class="visual-card visual-small">
+          <img src="assets/images__7_.jfif" alt="Campanha publicitária Aqualife">
+        </div>
+        <div class="floating-badge"><strong>4</strong><span>formatos disponíveis</span></div>
+      </div>
+
+      <div class="solutions-copy reveal">
+        <p class="eyebrow dark"><span></span>Soluções de fornecimento</p>
+        <h2>Aqualife para casa, empresas, eventos e revenda.</h2>
+        <p>O site organiza o pedido de acordo com a necessidade do cliente e prepara uma mensagem comercial completa para acelerar o atendimento.</p>
+        <div class="solution-list">
+          <button type="button" class="solution-option active" data-solution="Casa e família">
+            <span>01</span><div><b>Casa e família</b><small>Opções para consumo individual e familiar.</small></div>
+          </button>
+          <button type="button" class="solution-option" data-solution="Empresas e escritórios">
+            <span>02</span><div><b>Empresas e escritórios</b><small>Pedidos regulares para equipas e espaços comerciais.</small></div>
+          </button>
+          <button type="button" class="solution-option" data-solution="Eventos">
+            <span>03</span><div><b>Eventos</b><small>Organização por quantidade, tamanho e data.</small></div>
+          </button>
+          <button type="button" class="solution-option" data-solution="Revenda e distribuição">
+            <span>04</span><div><b>Revenda e distribuição</b><small>Solicitação comercial para pontos de venda.</small></div>
+          </button>
+        </div>
+        <a class="text-link" href="#orcamento">Montar pedido para esta solução <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="quality-section" id="qualidade">
+      <div class="quality-bg" aria-hidden="true"></div>
+      <div class="section quality-inner">
+        <div class="quality-copy reveal">
+          <p class="eyebrow light"><span></span>Pureza em cada detalhe</p>
+          <h2>Uma experiência de marca construída em torno de água, cuidado e confiança.</h2>
+          <p>A comunicação foi organizada para destacar o produto sem poluição visual: luz azul, branco puro, verde-limão e movimentos líquidos suaves.</p>
+          <div class="quality-features">
+            <article><span>01</span><div><b>Identidade consistente</b><p>As garrafas originais permanecem como centro de toda a experiência.</p></div></article>
+            <article><span>02</span><div><b>Navegação rápida</b><p>O visitante encontra o produto e inicia o pedido sem etapas desnecessárias.</p></div></article>
+            <article><span>03</span><div><b>Design responsivo</b><p>Composição adaptada para computador, tablet e telemóvel.</p></div></article>
+          </div>
+        </div>
+        <div class="quality-product reveal">
+          <div class="quality-ring"></div>
+          <img src="assets/product-25l-cutout.png" alt="Aqualife 25 litros em destaque">
+          <div class="quality-stat stat-a"><b>25 L</b><span>grande consumo</span></div>
+          <div class="quality-stat stat-b"><b>360°</b><span>experiência visual</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journey-section">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow dark"><span></span>Pedido simplificado</p>
+          <h2>Da escolha ao contacto em menos de um minuto.</h2>
+        </div>
+        <p>O fluxo foi desenhado para transformar interesse em pedido comercial com clareza.</p>
+      </div>
+      <div class="journey-grid">
+        <article class="reveal"><span>01</span><i>◉</i><h3>Escolha</h3><p>Selecione os tamanhos e as quantidades desejadas.</p></article>
+        <article class="reveal"><span>02</span><i>＋</i><h3>Organize</h3><p>O site cria automaticamente o resumo do orçamento.</p></article>
+        <article class="reveal"><span>03</span><i>↗</i><h3>Envie</h3><p>O pedido segue pronto para contacto comercial.</p></article>
+        <article class="reveal"><span>04</span><i>✓</i><h3>Confirme</h3><p>A equipa responde com disponibilidade e condições.</p></article>
+      </div>
+    </section>
+
+    <section class="section quote-section" id="orcamento">
+      <div class="quote-panel reveal">
+        <div class="quote-intro">
+          <p class="eyebrow light"><span></span>Orçamento automático</p>
+          <h2>Monte o seu pedido Aqualife.</h2>
+          <p>Adicione produtos, informe a finalidade e envie uma mensagem organizada para atendimento.</p>
+          <div class="quote-bottle-stack" aria-hidden="true">
+            <img src="assets/product-500ml-cutout.png" alt="">
+            <img src="assets/product-1_5l-cutout.png" alt="">
+            <img src="assets/product-10l-cutout.png" alt="">
+          </div>
+        </div>
+
+        <form class="quote-form" id="quote-form">
+          <div class="form-row two-cols">
+            <label>Nome ou empresa
+              <input type="text" name="name" autocomplete="name" placeholder="Ex.: João / Loja Central" required>
+            </label>
+            <label>Telefone
+              <input type="tel" name="phone" autocomplete="tel" placeholder="Ex.: +258 84 000 0000" required>
+            </label>
+          </div>
+          <div class="form-row two-cols">
+            <label>Cidade ou zona
+              <input type="text" name="location" autocomplete="address-level2" placeholder="Ex.: Nampula" required>
+            </label>
+            <label>Tipo de pedido
+              <select name="purpose" id="purpose-select">
+                <option>Casa e família</option>
+                <option>Empresas e escritórios</option>
+                <option>Eventos</option>
+                <option>Revenda e distribuição</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="quote-summary">
+            <div class="summary-head"><b>Produtos selecionados</b><button type="button" id="clear-quote">Limpar</button></div>
+            <div id="quote-items" class="quote-items" aria-live="polite">
+              <p class="empty-quote">Ainda não adicionou produtos. Use os cartões acima ou os botões abaixo.</p>
+            </div>
+            <div class="quick-add" aria-label="Adicionar rapidamente ao orçamento">
+              <button type="button" data-quick-add="500ml">+ 500 ml</button>
+              <button type="button" data-quick-add="1500ml">+ 1,5 L</button>
+              <button type="button" data-quick-add="10l">+ 10 L</button>
+              <button type="button" data-quick-add="25l">+ 25 L</button>
+            </div>
+          </div>
+
+          <label>Observações
+            <textarea name="notes" rows="4" placeholder="Ex.: Quantidade para evento, frequência de entrega ou melhor horário para contacto."></textarea>
+          </label>
+
+          <label class="consent"><input type="checkbox" required><span>Autorizo o contacto comercial sobre este pedido.</span></label>
+          <button class="button button-lime submit-quote" type="submit">Enviar pedido pelo WhatsApp <span>→</span></button>
+          <p class="form-note">O site não realiza pagamento. O orçamento e as condições são confirmados pela equipa comercial.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section faq-section">
+      <div class="faq-heading reveal">
+        <p class="eyebrow dark"><span></span>Perguntas frequentes</p>
+        <h2>Informação clara antes do contacto.</h2>
+      </div>
+      <div class="faq-list reveal">
+        <article class="faq-item">
+          <button type="button" aria-expanded="false"><span>Quais tamanhos aparecem neste site?</span><i>+</i></button>
+          <div><p>O catálogo em destaque apresenta as quatro opções enviadas: 500 ml, 1,5 litros, 10 litros e 25 litros.</p></div>
+        </article>
+        <article class="faq-item">
+          <button type="button" aria-expanded="false"><span>Posso pedir para casa, empresa ou evento?</span><i>+</i></button>
+          <div><p>Sim. O formulário permite indicar a finalidade do pedido para que o atendimento seja direcionado corretamente.</p></div>
+        </article>
+        <article class="faq-item">
+          <button type="button" aria-expanded="false"><span>O site calcula preços automaticamente?</span><i>+</i></button>
+          <div><p>Não há preços publicados porque podem variar conforme quantidade, localização e condição comercial. O site organiza o pedido e envia os dados para cotação.</p></div>
+        </article>
+        <article class="faq-item">
+          <button type="button" aria-expanded="false"><span>As garrafas mostradas foram alteradas?</span><i>+</i></button>
+          <div><p>Não. O site utiliza as imagens fornecidas como referência visual, mantendo rótulos, tampas, cores, formatos e capacidades.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="contact-orb" aria-hidden="true"></div>
+      <div class="section contact-inner">
+        <div class="contact-copy reveal">
+          <p class="eyebrow light"><span></span>Contacto comercial</p>
+          <h2>Pureza que acompanha cada momento.</h2>
+          <p>Fale com a Aqualife para consultar disponibilidade, condições comerciais e opções de fornecimento.</p>
+          <div class="contact-actions">
+            <a class="button button-lime" href="#orcamento">Montar orçamento</a>
+            <a class="button button-glass" href="tel:+25826215524">Ligar: 26 21 55 24</a>
+          </div>
+        </div>
+        <div class="contact-card reveal">
+          <div class="brand-lockup contact-lockup" aria-label="Aqualife Água Purificada">
+            <span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="brand-copy"><strong>Aqualife</strong><small>Água Purificada</small></span>
+          </div>
+          <dl>
+            <div><dt>Empresa</dt><dd>LifePack Limitada</dd></div>
+            <div><dt>Telefone</dt><dd><a href="tel:+25826215524">+258 26 21 55 24</a></dd></div>
+            <div><dt>Endereço</dt><dd>Av. do Trabalho n.º 952, Nampula</dd></div>
+            <div><dt>Origem</dt><dd>Produto de Moçambique</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="quote-dock" id="quote-dock" aria-live="polite">
+    <button type="button" id="quote-dock-button" aria-label="Abrir resumo do orçamento">
+      <span class="dock-icon">＋</span>
+      <span><b id="dock-count">0 produtos</b><small>Meu orçamento</small></span>
+      <i>→</i>
+    </button>
+  </aside>
+
+  <a class="whatsapp-float" id="whatsapp-float" href="#orcamento" aria-label="Abrir orçamento">
+    <span>◉</span><b>Pedir orçamento</b>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand brand-lockup footer-brand" href="#inicio" aria-label="Aqualife Água Purificada">
+        <span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-copy"><strong>Aqualife</strong><small>Água Purificada</small></span>
+      </a>
+      <p>Água pura para todos os momentos.</p>
+      <nav aria-label="Links do rodapé">
+        <a href="#produtos">Produtos</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#qualidade">Qualidade</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Aqualife. Todos os direitos reservados.</span>
+      <span>Website responsivo com experiência cinematográfica.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
